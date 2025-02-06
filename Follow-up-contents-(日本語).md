@@ -277,8 +277,8 @@ your-username@XXX:~$ code .
 # install vs code for wsl ....
 # VS Codeが立ち上がります
 ```
-## Mac・Windows共通
-### 4. 基本的なプログラミング知識・アルゴリズムとデータ構造
+# Mac・Windows共通
+## 4. 基本的なプログラミング知識・アルゴリズムとデータ構造
 
 プログラミングの基本的な概念として、アルゴリズムとデータ構造というものがあります。  
 以下のサイトを参考にして、それらがどういうものなのか理解しましょう。
@@ -306,7 +306,7 @@ Easyレベルの正答率の低いものや、Midレベルにもぜひ挑戦し�
 * stringとfor文: [https://atcoder.jp/contests/abc081/tasks/abc081\_a](https://atcoder.jp/contests/abc081/tasks/abc081_a)   
 * 多重for文: [https://atcoder.jp/contests/abc087/tasks/abc087\_b](https://atcoder.jp/contests/abc087/tasks/abc087_b) 
 
-### 5. Web Service と API
+## 5. Web Service と API
 
 メルカリを始めとして、みなさんが普段使っているアプリやwebサイトはインターネットを介してコンテンツをやり取りすることで成り立っています。それらを実装するうえで基本的な知識となるのがWeb ServiceとAPIと呼ばれるものです。
 
