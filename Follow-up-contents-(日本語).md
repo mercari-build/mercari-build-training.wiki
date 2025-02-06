@@ -121,7 +121,7 @@ go version go1.23.4 darwin/arm64
 プログラムはエディタとよばれるアプリを使って書きます。  
 Build@Mercari TrainingではVSCodeというエディタを紹介します。
 
-![][image1]  
+
 ↑VSCodeやその他エディタを使うとこんな感じに自動で色がつくのでプログラムが書きやすいです。
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
@@ -239,7 +239,7 @@ go version go1.23.4 linux/amd64
 プログラムはエディタとよばれるアプリを使って書きます。  
 Build@Mercari TrainingではVSCodeというエディタを紹介します。
 
-![][image1]  
+
 ↑VSCodeやその他エディタを使うとこんな感じに自動で色がつくのでプログラムが書きやすいです。
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
