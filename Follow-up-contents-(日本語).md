@@ -3,6 +3,14 @@ Build@MercariのTrainingに参加する前に理解しておいてほしい内�
 
 このドキュメントの読み終えるのにかかる想定時間は約3時間です。
 
+> [!TIP] 
+> 実際の開発では、基本的に公式のドキュメントを参照しますが、ここではわかりやすさを重視して個人のブログ記事など公式以外のサイトも多く紹介しています。
+> それらは公式ドキュメントよりも理解しやすく役に立つものも多いですが、一方で情報が間違っていることもあるので注意が必要です。  
+> 読みやすいサイトで概要を理解したあと、最終的には公式ドキュメントで確認するのがおすすめです。  
+> ※公式ドキュメントとは、その技術を開発している団体が公表しているドキュメントのこと。例.[Python公式ドキュメント](https://docs.python.org/3/) 
+
+
+
 # このドキュメントのゴール
 
 このドキュメントは以下の5つの項目ができるようになることを目標としています。
@@ -28,13 +36,6 @@ Build@MercariのTrainingに参加する前に理解しておいてほしい内�
 > [!NOTE]
 > 理解できなかった点はフォローアップセッションで質問できますので、心配はいりません。  
 > また、すでに知っている内容についてはスキップしても問題ありません。
-
-
-> [!TIP] 
-> 実際の開発では、基本的に公式のドキュメントを参照しますが、ここではわかりやすさを重視して個人のブログ記事など公式以外のサイトも多く紹介しています。
-> それらは公式ドキュメントよりも理解しやすく役に立つものも多いですが、一方で情報が間違っていることもあるので注意が必要です。  
-> 読みやすいサイトで概要を理解したあと、最終的には公式ドキュメントで確認するのがおすすめです。  
-> ※公式ドキュメントとは、その技術を開発している団体が公表しているドキュメントのこと。例. https://docs.python.org/3/ 
 
 
 
@@ -150,7 +151,7 @@ Build@Mercari TrainingではVSCodeというエディタを紹介します。
 
 # Windowsの方
 
-Macの方はここは飛ばして[次の章](#Mac・Windows共通)に行きましょう
+Macの方はここは飛ばして[次の章](#macwindows共通)に行きましょう
 
 ### 1. Linuxコマンドを使ってみよう
 
@@ -296,14 +297,16 @@ your-username@XXX:~$ code .
 
 Build@Mercariの選考でもそうだったように、新卒・中途にかかわらず採用試験の際には、最低限のプログラミング能力があるか確認するために、最初のスキルテストとしてこういった課題を課している企業が数多くあります。
 
-**さらに興味がある方は...**  
-上記で挙げているのは、LeetCodeのEasyのレベルの中でも簡単な問題です。  
-Easyレベルの正答率の低いものや、Midレベルにもぜひ挑戦してみてください。  
-また、AtCoderというサイトでは誰でも参加できるアルゴリズムのコンテストが開催されています。興味のある方は以下の問題にトライしたり、余裕があればコンテストにも参加してみてください。
-
-* a x b の偶奇判定: [https://atcoder.jp/contests/abc086/tasks/abc086\_a](https://atcoder.jp/contests/abc086/tasks/abc086_a)   
-* stringとfor文: [https://atcoder.jp/contests/abc081/tasks/abc081\_a](https://atcoder.jp/contests/abc081/tasks/abc081_a)   
-* 多重for文: [https://atcoder.jp/contests/abc087/tasks/abc087\_b](https://atcoder.jp/contests/abc087/tasks/abc087_b) 
+> [!NOTE] 
+> さらに興味がある方は...
+> 上記で挙げているのは、LeetCodeのEasyのレベルの中でも簡単な問題です。  
+> Easyレベルの正答率の低いものや、Midレベルにもぜひ挑戦してみてください。  
+> 
+> また、AtCoderというサイトでは誰でも参加できるアルゴリズムのコンテストが開催されています。興味のある方は以下の問題にトライしたり、余裕があればコンテストにも参加してみてください。
+> 
+> * a x b の偶奇判定: [https://atcoder.jp/contests/abc086/tasks/abc086\_a](https://atcoder.jp/contests/abc086/tasks/abc086_a)   
+> * stringとfor文: [https://atcoder.jp/contests/abc081/tasks/abc081\_a](https://atcoder.jp/contests/abc081/tasks/abc081_a)   
+> * 多重for文: [https://atcoder.jp/contests/abc087/tasks/abc087\_b](https://atcoder.jp/contests/abc087/tasks/abc087_b) 
 
 ## 5. Web Service と API
 
