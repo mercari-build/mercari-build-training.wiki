@@ -1,3 +1,5 @@
+# フォローアップコンテンツ
+
 Build@MercariのTrainingに参加する前に理解しておいてほしい内容をリストアップしています。リストのコンテンツを参考に自分でも調べたりしながらできる限り理解しておきましょう。[^1]
 
 ## このドキュメントのゴール
@@ -62,7 +64,8 @@ Linuxコマンドとは、みなさんがやっているPCの操作などををC
 
 ### 
 
-アプリケーション \> ユーティリティ \> ターミナル から**ターミナル**というアプリを起動することができます。ターミナルを起動して、様々な**コマンド**を打ってみましょう。
+アプリケーション > ユーティリティ > ターミナル   
+から**ターミナル**というアプリを起動することができます。ターミナルを起動して、様々な**コマンド**を打ってみましょう。
 
 以下のサンプルでは以下のコマンドを実行しています
 
@@ -72,7 +75,7 @@ Linuxコマンドとは、みなさんがやっているPCの操作などををC
 * open  
 * python3
 
-```py
+```sh
 # 今いる場所を表示する
 $ pwd 
 /tmp/build-tutorial # ここには皆さんそれぞれのパスが表示されます
@@ -108,7 +111,7 @@ Training programではGoを使うので、みなさんのパソコンで使え�
 こちらからgoをダウンロードしてください。  
 [https://go.dev/doc/install](https://go.dev/doc/install)
 
-```py
+```sh
 # terminalで以下のコマンドが実行できることを確認する
 $ go version
 go version go1.23.4 darwin/arm64
@@ -121,7 +124,7 @@ go version go1.23.4 darwin/arm64
 プログラムはエディタとよばれるアプリを使って書きます。  
 Build@Mercari TrainingではVSCodeというエディタを紹介します。
 
-
+![][image1]  
 ↑VSCodeやその他エディタを使うとこんな感じに自動で色がつくのでプログラムが書きやすいです。
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
@@ -178,7 +181,7 @@ New password:<your password>           <---ここを入力する (打っても�
 * explorer.exe .  
 * python3
 
-```py
+```sh
 # 今いる場所を表示する
 your-username@XXX:~$ pwd
 /home/your-username 
@@ -215,7 +218,7 @@ Hello, world!
 GoはMercariの開発でよく使われているプログラミング言語です。  
 Training programではGoを使うので、みなさんのパソコンで使えるようにしましょう。
 
-```py
+```sh
 # go コマンドを打ってみると、インストールするように言われる
 your-username@XXX:~$ go
 Command 'go' not found, but can be installed with:
@@ -239,7 +242,7 @@ go version go1.23.4 linux/amd64
 プログラムはエディタとよばれるアプリを使って書きます。  
 Build@Mercari TrainingではVSCodeというエディタを紹介します。
 
-
+![Image](https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b)
 ↑VSCodeやその他エディタを使うとこんな感じに自動で色がつくのでプログラムが書きやすいです。
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
@@ -248,11 +251,11 @@ Build@Mercari TrainingではVSCodeというエディタを紹介します。
 ご自身で既に利用しているエディタがある場合は、VSCodeはDownloadしなくて大丈夫です。
 
 Windowsでインストールする方は、全部にチェックを入れると便利です。  
-![][image2]
+![Image](https://github.com/user-attachments/assets/c89adf00-d5d4-4b24-918a-764ccdf25b8f)
 
 インストールが終わったら、WSL(※Ubuntuというアプリが開くのこと)経由でVS Codeを立ち上げてみましょう。これができると作業フォルダを簡単にテキストエディタで開くことができます。
 
-```py
+```shell
 # 今いる場所をVS code上で開く ※ . は今いるパスのことです
 your-username@XXX:~$ code . 
 # install vs code for wsl ....
@@ -298,3 +301,4 @@ Build@MercariのTrainingでは、実際にAPIを実装してWeb Serviceの開発
 具体的な実装はTrainingを通して学びますので、ここでは”Web Service”、”API”という言葉の意味を何となく説明できる程度で十分です。
 
 [^1]:  実際の開発では、基本的に公式のドキュメント（その技術を開発している団体が公表しているドキュメントのこと。例. https://docs.python.org/3/ ）を参照しますが、ここではわかりやすさを重視して個人のブログ記事など公式以外のサイトも多く紹介しています。それらは公式ドキュメントよりも理解しやすく役に立つものも多いですが、一方で情報が間違っていることもあるので注意が必要です。読みやすいサイトで概要を理解したあと、最終的には公式ドキュメントで確認するのがおすすめです。
+
