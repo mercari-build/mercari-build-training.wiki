@@ -61,13 +61,13 @@ You don’t need to memorize these terms blindly. Whenever you encounter an unfa
 
 If you’re curious about the minimum set of terms you should know, you can refer to pages like the following:
 
-[【List of Programming Terms】A Beginner’s Guide in Simple Explanations](https://runteq.jp/blog/programming-school/language/22523/)
+[Coding Terminology: 68 Terms and Definitions To Know](https://www.indeed.com/career-advice/career-development/coding-terminology)
 
 
 # For Mac Users
 
 > [!NOTE]
-> If you are on Windows, please jump to [here](#windowsの方)
+> If you are on Windows, please jump to [here](#for-windows-users)
 
 ## 1. Try Using Linux Commands
 
@@ -147,7 +147,7 @@ If you already have an editor you typically use, you don’t need to download VS
 
 # For Windows Users
 
-Mac users can skip this section and go to the [next chapter](#macwindows共通).
+Mac users can skip this section and go to the [next chapter](#macwindows-common).
 
 ## 1. Try Using Linux Commands
 
@@ -312,4 +312,3 @@ In the Build@Mercari Training, you will actually implement APIs and experience W
 * [What is a Web Service & API? - Part 1 Web Services](https://www.youtube.com/watch?v=9HazqiH4Gag)
 
 You will learn the specific implementation through the Training, so for now, it’s enough to have a general idea of what “Web Service” and “API” mean and be able to explain them in broad terms.
-```
