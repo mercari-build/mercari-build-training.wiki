@@ -262,7 +262,6 @@ Please download it from this site.
 If you already have an editor you typically use, you don’t need to download VSCode.
 
 When installing on Windows, selecting all checkboxes makes it more convenient.  
-![Image](https://github.com/user-attachments/assets/c89adf00-d5d4-4b24-918a-764ccdf25b8f)
 
 After installation, let’s launch VSCode through WSL (i.e., via the Ubuntu app). This allows you to easily open your working folder in the text editor.
 
