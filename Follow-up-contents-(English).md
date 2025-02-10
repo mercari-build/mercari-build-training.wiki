@@ -279,8 +279,8 @@ your-username@XXX:~$ code .
 When talking about programming fundamentals, there are concepts known as algorithms and data structures.  
 Refer to the following site to understand what they are:
 
-* [Algorithms and Data Structures in One Week](https://sevendays-study.com/algorithm/)  
-  * For starters, it’s enough if you can understand up to Day 3 of the “Introductory” section, but if you’re interested, feel free to continue studying further!
+* [DSA for Beginners](https://www.geeksforgeeks.org/complete-guide-to-dsa-for-beginners/)  
+  * For starters, It's fine you can first understand up to the chapter on Queues.
 
 Once you understand the general idea of what algorithms and data structures are, sign up for a site called LeetCode and try solving the following problems:
 
