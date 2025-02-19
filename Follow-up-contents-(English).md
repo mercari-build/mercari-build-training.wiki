@@ -136,7 +136,7 @@ go version go1.23.4 darwin/arm64
 Programs are written using an app called an editor.  
 In Build@Mercari Training, we will introduce an editor called VSCode.
 
-![Image](https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b)
+<img src="https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b">
 ↑ When using VSCode or other editors, the program text is automatically colored, making it easier to write.
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
@@ -253,7 +253,7 @@ go version go1.23.4 linux/amd64
 Programs are written using an app called an editor.  
 In Build@Mercari Training, we will introduce an editor called VSCode.
 
-![Image](https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b)
+<img src="https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b">
 ↑ When using VSCode or other editors, the program text is automatically colored, making it easier to write.
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
