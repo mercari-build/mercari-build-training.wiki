@@ -22,16 +22,16 @@ This document aims to enable you to achieve proficiency in the following areas:
    Possession of your own GitHub account.
 
 If you feel confident in all these areas, you may skip the remainder of this document.
-If there are any terms you do not understand or areas you struggle with, please read this document to the end.
+If you encounter terms that are unfamiliar or areas where you face difficulties, please read through this document entirely.
 
 > [!NOTE]
-> If there are points you do not understand, you can ask questions during a follow-up session, so don’t worry.  
-> Also, if there is information you already know, feel free to skip those parts.
+> If you find any topics unclear, feel free to ask questions during a follow-up session. 
+> You’re welcome to skip sections covering information you're already familiar with.
 
 > [!TIP]
-> In actual development, you typically refer to official documentation. However, for the sake of clarity, we introduce a lot of unofficial sites here, such as personal blog posts.  
-> These can often be easier to understand than the official docs, but there can be inaccuracies, so please be cautious.  
-> After grasping the overview from an easy-to-read site, it’s recommended to finally confirm it with the official documentation.  
+> In actual development, referencing official documentation is common practice. For clarity, we introduce a lot of unofficial sites here, such as personal blog posts.  
+> While these resources might be more accessible for beginners, they may contain inaccuracies, so please be cautious.  
+> After understanding the basics from these sources, verify the information using official documentation.  
 > *Official documentation refers to documents published by the organization that develops that technology (e.g., [Python Official Documentation](https://docs.python.org/3/)).*
 
 
@@ -39,7 +39,7 @@ If there are any terms you do not understand or areas you struggle with, please 
 
 ### Try Programming in Your Browser!
 
-Normally, to start programming, you need to set up a development environment on your computer. However, these days various websites allow you to experience programming directly in your web browser, which is sufficient for just trying it out.
+Normally, to start programming, you need to set up a development environment on your computer. However, these days various websites allow you to experience programming directly in your web browser; which is sufficient for just trying it out.
 
 As a common practice among software engineers, when learning a new programming language for the first time, you start by writing a program that prints the string "Hello, World!" on the screen. This simple program is frequently used as the first step to get used to the basic syntax.
 
@@ -58,7 +58,7 @@ When you first start programming, you’ll come across many terms you don’t un
 
 You don’t need to memorize these terms blindly. Whenever you encounter an unfamiliar term while reading documentation, look it up and understand it then and there.
 
-If you’re curious about the minimum set of terms you should know, you can refer to pages like the following:
+If you’re curious about the minimum set of terms you should know, you can refer to pages such as the one below:
 
 [Coding Terminology: 68 Terms and Definitions To Know](https://www.indeed.com/career-advice/career-development/coding-terminology)
 
@@ -70,7 +70,7 @@ If you’re curious about the minimum set of terms you should know, you can refe
 
 ## 1. Try Using Linux Commands
 
-Linux commands are instructions for operating your PC tasks, etc., through a CUI (text-based interface).
+Linux commands are instructions for operating your PC tasks, etc., through a CUI (Character User Interface); also known as a CLI (Command Line Interface). This interface is where commands are inputted to interact with programs.
 
 For example, the `ls` command displays files in a folder, `cd` command moves directories, and so on. Linux commands allow for simple and efficient operations and are an essential skill for programming and system administration.
 
@@ -136,7 +136,7 @@ Programs are written using an app called an editor.
 In Build@Mercari Training, we will introduce an editor called VSCode.
 
 <img src="https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b">
-↑ When using VSCode or other editors, the program text is automatically colored, making it easier to write.
+↑ When using VSCode or other editors, the program text is automatically colored; making it easier to write.
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
 Please download it from this site.
@@ -253,7 +253,7 @@ Programs are written using an app called an editor.
 In Build@Mercari Training, we will introduce an editor called VSCode.
 
 <img src="https://github.com/user-attachments/assets/d5ae4d8a-39b3-445e-bd32-301a312e023b">
-↑ When using VSCode or other editors, the program text is automatically colored, making it easier to write.
+↑ When using VSCode or other editors, the program text is automatically colored; making it easier to write.
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)  
 Please download it from this site.
