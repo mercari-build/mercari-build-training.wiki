@@ -16,7 +16,7 @@ This document aims to enable you to achieve proficiency in the following areas:
    Able to use some sort of programming text editor (e.g., VSCode).
 
 4. **Understanding of Basic Programming Syntax**  
-   Able to write simple programs using if statements and for loops.
+   Able to write simple programs using conditional statements (ex: if-statements) and loops (ex: for-loops)
 
 5. **GitHub Account Creation**  
    Possession of your own GitHub account.
