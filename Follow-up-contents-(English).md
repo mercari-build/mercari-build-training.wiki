@@ -1,11 +1,10 @@
-Build@Mercari has listed content that we would like you to understand before participating in the Training.  
-Please refer to the list of contents, do your own research, and try to understand as much as possible.
+This document is intended to be a reference for participants before engaging in the Training at Build@Mercari. It outlines essential content you are expected to understand prior to participating. Please review the list of topics, conduct your own research, and aim to comprehend as much as possible.
 
 The approximate time to read through this document is about 3 hours.
 
 # Goal of This Document
 
-This document aims to enable you to achieve the following 5 items:
+This document aims to enable you to achieve proficiency in the following areas:
 
 1. **Basic Linux Command Operations**  
    Able to execute basic Linux commands using Terminal or WSL (Windows Subsystem for Linux).
@@ -20,9 +19,9 @@ This document aims to enable you to achieve the following 5 items:
    Able to write simple programs using if statements and for loops.
 
 5. **GitHub Account Creation**  
-   You have your own GitHub account.
+   Possession of your own GitHub account.
 
-If you are confident with all of these items, you can close this document without any issues.  
+If you feel confident in all these areas, you may skip the remainder of this document.
 If there are any terms you do not understand or areas you struggle with, please read this document to the end.
 
 > [!NOTE]
