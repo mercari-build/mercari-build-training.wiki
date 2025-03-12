@@ -1,9 +1,11 @@
-技術課題を提出する際に以下をご確認ください
+技術課題を提出する際に以下をご確認ください。
 
 * リポジトリがpublicになっている
 * STEP1~8とExtra1のうちoptional以外のタスクを終え、mainブランチにmergeされている
 
-選考時には
+選考時には以下のコマンドUbuntu環境で実行します。  
+ご自身の環境でそれらが動くことを確認してからご提出ください。
+
 ```sh
 $ docker run -d -p 9001:9000 <your docker image> #example: ghcr.io/<userid>/mercari-build-training:main
 $ sleep 60 
