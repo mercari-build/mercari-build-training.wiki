@@ -37,7 +37,7 @@ curl -X GET 'http://127.0.0.1:9000/items'
 ※`{any string}`や`{any image file}`は任意の文字列や画像ファイルを示します。`{any string}`という文字をリクエストするという意味ではありません。
 
 
-## Submission of Technical Task
+## Submission of Technical assessment
 
 Please ensure the following when submitting the technical task:
 
