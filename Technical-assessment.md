@@ -77,10 +77,10 @@ curl -X GET 'http://127.0.0.1:9000/items'
 
 ## よくある質問
 Q: 手元でBuildしたimageは動くのに、CIでbuildしたimageがローカルで動きません  
-
-CIがマルチビルド（multi-build）に対応するよう3/12に変更されたため、いまお使いのリポジトリが古いままだと、CIでビルドしたコンテナイメージがローカルで動かない可能性があります。最新のリポジトリをpullして、手元のソースコードを最新状態にしましょう。
+CIと手元のPCのCPUが違う場合に動かないことがあります。
+マルチCPUに対応するようCIが3/12に変更されたため、最新のリポジトリをpullして再度buildしてみてください。
 
 Q: The image built locally works, but the image built in CI does not work locally.
 
-Since CI was changed to support multi-build on March 12, if your repository is outdated, the container image built in CI may not work locally. Pull the latest repository and update your local source code to the latest version.
+If the CPU of the CI and your local PC are different, it may not work. Since CI was changed to support multi-CPU on March 12, please pull the latest repository and try building again.
 
