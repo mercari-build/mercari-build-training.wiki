@@ -73,3 +73,14 @@ curl -X GET 'http://127.0.0.1:9000/items'
 ```
 
 `{any string}` and `{any image file}` indicate any string or image file. It does not mean to request the literal string `{any string}`.
+
+
+## よくある質問
+Q: 手元でBuildしたimageは動くのに、CIでbuildしたimageがローカルで動きません  
+
+CIがマルチビルド（multi-build）に対応するよう3/12に変更されたため、いまお使いのリポジトリが古いままだと、CIでビルドしたコンテナイメージがローカルで動かない可能性があります。最新のリポジトリをpullして、手元のソースコードを最新状態にしましょう。
+
+Q: The image built locally works, but the image built in CI does not work locally.
+
+Since CI was changed to support multi-build on March 12, if your repository is outdated, the container image built in CI may not work locally. Pull the latest repository and update your local source code to the latest version.
+
